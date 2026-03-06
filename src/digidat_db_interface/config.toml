@@ -1,0 +1,16 @@
+[database]
+# Default path to the SQLite database file (override in code or via env if needed)
+# default_path = "DIGIdat_MetadataAndMeasurements.db"
+default_path = ""
+
+[pragma]
+# SQLite PRAGMA settings for performance and reliability
+cache_size    = -100000       # ~400 MiB page cache
+journal_mode  = "WAL"         # Write-Ahead Logging
+synchronous   = "NORMAL"      # Balanced durability vs. speed
+temp_store    = "MEMORY"      # Store temp tables in RAM
+mmap_size     = 1000000000     # Allow up to 1 GiB file mapping
+
+[logging]
+# Default logging level (can be overridden in code)
+level = "INFO"
